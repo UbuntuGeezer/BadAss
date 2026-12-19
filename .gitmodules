@@ -1,0 +1,3 @@
+[submodule "BadAssVer"]
+	path = BadAssVer
+	url = https://git@github.com/UbuntuGeezer/BadAssVer.git
